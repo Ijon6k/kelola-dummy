@@ -1,0 +1,2368 @@
+{
+    "waste-overview": {
+        "totalWaste": 33465,
+        "industrialWaste": 20465,
+        "domesticWaste": 13000,
+        "sites": 12,
+        "activeVendors": 3
+    },
+    "activityLogs": [
+        {
+            "id": "1",
+            "site": "Jakarta Selatan",
+            "vendor": "Pituku",
+            "category": "SLUDGE",
+            "wasteType": "Hazardous (B3)",
+            "volume": 320,
+            "unit": "ton",
+            "status": "ON_PROGRESS",
+            "date": "2026-03-03",
+            "gps": null,
+            "outcomes": [
+                {
+                    "name": "RDF Cement Kiln",
+                    "value": 100
+                },
+                {
+                    "name": "Landfill",
+                    "value": 0
+                }
+            ],
+            "photos": [
+                "/dummy/image1.jpg",
+                "/dummy/image2.jpg",
+                "/dummy/image3.jpg",
+                "/dummy/image4.jpg",
+                "/dummy/image5.jpg"
+            ]
+        },
+        {
+            "id": "2",
+            "site": "Cikarang",
+            "vendor": "Pituku",
+            "category": "SLUDGE",
+            "wasteType": "Non Hazardous",
+            "volume": 210,
+            "unit": "ton",
+            "status": "COMPLETED",
+            "date": "2026-02-15",
+            "gps": null,
+            "outcomes": [
+                {
+                    "name": "RDF Cement Kiln",
+                    "value": 100
+                },
+                {
+                    "name": "Landfill",
+                    "value": 0
+                }
+            ],
+            "photos": [
+                "/dummy/image1.jpg",
+                "/dummy/image2.jpg",
+                "/dummy/image3.jpg",
+                "/dummy/image4.jpg",
+                "/dummy/image5.jpg"
+            ]
+        },
+        {
+            "id": "3",
+            "site": "Bekasi",
+            "vendor": "Pituku",
+            "category": "SLUDGE",
+            "wasteType": "Hazardous (B3)",
+            "volume": 400,
+            "unit": "ton",
+            "status": "COMPLETED",
+            "date": "2026-01-20",
+            "gps": null,
+            "outcomes": [
+                {
+                    "name": "RDF Cement Kiln",
+                    "value": 100
+                },
+                {
+                    "name": "Landfill",
+                    "value": 0
+                }
+            ],
+            "photos": [
+                "/dummy/image1.jpg",
+                "/dummy/image2.jpg",
+                "/dummy/image3.jpg",
+                "/dummy/image4.jpg",
+                "/dummy/image5.jpg"
+            ]
+        },
+        {
+            "id": "4",
+            "site": "Karawang",
+            "vendor": "Pituku",
+            "category": "SLUDGE",
+            "wasteType": "Non Hazardous",
+            "volume": 180,
+            "unit": "ton",
+            "status": "ON_PROGRESS",
+            "date": "2026-03-01",
+            "gps": null,
+            "outcomes": [
+                {
+                    "name": "RDF Cement Kiln",
+                    "value": 100
+                },
+                {
+                    "name": "Landfill",
+                    "value": 0
+                }
+            ],
+            "photos": [
+                "/dummy/image1.jpg",
+                "/dummy/image2.jpg",
+                "/dummy/image3.jpg",
+                "/dummy/image4.jpg",
+                "/dummy/image5.jpg"
+            ]
+        },
+        {
+            "id": "5",
+            "site": "Cilegon",
+            "vendor": "Pituku",
+            "category": "SLUDGE",
+            "wasteType": "Hazardous (B3)",
+            "volume": 350,
+            "unit": "ton",
+            "status": "COMPLETED",
+            "date": "2026-02-05",
+            "gps": null,
+            "outcomes": [
+                {
+                    "name": "RDF Cement Kiln",
+                    "value": 100
+                },
+                {
+                    "name": "Landfill",
+                    "value": 0
+                }
+            ],
+            "photos": [
+                "/dummy/image1.jpg",
+                "/dummy/image2.jpg",
+                "/dummy/image3.jpg",
+                "/dummy/image4.jpg",
+                "/dummy/image5.jpg"
+            ]
+        },
+        {
+            "id": "6",
+            "site": "Bandung",
+            "vendor": "Pituku",
+            "category": "SLUDGE",
+            "wasteType": "Non Hazardous",
+            "volume": 270,
+            "unit": "ton",
+            "status": "ON_PROGRESS",
+            "date": "2026-03-04",
+            "gps": null,
+            "outcomes": [
+                {
+                    "name": "RDF Cement Kiln",
+                    "value": 100
+                },
+                {
+                    "name": "Landfill",
+                    "value": 0
+                }
+            ],
+            "photos": [
+                "/dummy/image1.jpg",
+                "/dummy/image2.jpg",
+                "/dummy/image3.jpg",
+                "/dummy/image4.jpg",
+                "/dummy/image5.jpg"
+            ]
+        },
+        {
+            "id": "7",
+            "site": "Semarang",
+            "vendor": "Pituku",
+            "category": "SLUDGE",
+            "wasteType": "Hazardous (B3)",
+            "volume": 390,
+            "unit": "ton",
+            "status": "COMPLETED",
+            "date": "2026-02-28",
+            "gps": null,
+            "outcomes": [
+                {
+                    "name": "RDF Cement Kiln",
+                    "value": 100
+                },
+                {
+                    "name": "Landfill",
+                    "value": 0
+                }
+            ],
+            "photos": [
+                "/dummy/image1.jpg",
+                "/dummy/image2.jpg",
+                "/dummy/image3.jpg",
+                "/dummy/image4.jpg",
+                "/dummy/image5.jpg"
+            ]
+        },
+        {
+            "id": "8",
+            "site": "Surabaya",
+            "vendor": "Pituku",
+            "category": "SLUDGE",
+            "wasteType": "Non Hazardous",
+            "volume": 310,
+            "unit": "ton",
+            "status": "ON_PROGRESS",
+            "date": "2026-03-02",
+            "gps": null,
+            "outcomes": [
+                {
+                    "name": "RDF Cement Kiln",
+                    "value": 100
+                },
+                {
+                    "name": "Landfill",
+                    "value": 0
+                }
+            ],
+            "photos": [
+                "/dummy/image1.jpg",
+                "/dummy/image2.jpg",
+                "/dummy/image3.jpg",
+                "/dummy/image4.jpg",
+                "/dummy/image5.jpg"
+            ]
+        },
+        {
+            "id": "9",
+            "site": "Depok",
+            "vendor": "Pituku",
+            "category": "DOMESTIC",
+            "wasteType": "Domestic Waste",
+            "volume": 120,
+            "unit": "ton",
+            "status": "COMPLETED",
+            "date": "2026-02-10",
+            "gps": null,
+            "outcomes": [
+                {
+                    "name": "Compost",
+                    "value": 45
+                },
+                {
+                    "name": "Alternative Fuel",
+                    "value": 30
+                },
+                {
+                    "name": "Biogas",
+                    "value": 15
+                },
+                {
+                    "name": "Landfill",
+                    "value": 10
+                }
+            ],
+            "photos": [
+                "/dummy/image1.jpg",
+                "/dummy/image2.jpg",
+                "/dummy/image3.jpg",
+                "/dummy/image4.jpg",
+                "/dummy/image5.jpg"
+            ]
+        },
+        {
+            "id": "10",
+            "site": "Bogor",
+            "vendor": "Pituku",
+            "category": "DOMESTIC",
+            "wasteType": "Domestic Waste",
+            "volume": 95,
+            "unit": "ton",
+            "status": "ON_PROGRESS",
+            "date": "2026-03-02",
+            "gps": null,
+            "outcomes": [
+                {
+                    "name": "Compost",
+                    "value": 45
+                },
+                {
+                    "name": "Alternative Fuel",
+                    "value": 30
+                },
+                {
+                    "name": "Biogas",
+                    "value": 15
+                },
+                {
+                    "name": "Landfill",
+                    "value": 10
+                }
+            ],
+            "photos": [
+                "/dummy/image1.jpg",
+                "/dummy/image2.jpg",
+                "/dummy/image3.jpg",
+                "/dummy/image4.jpg",
+                "/dummy/image5.jpg"
+            ]
+        },
+        {
+            "id": "11",
+            "site": "Tangerang",
+            "vendor": "Pituku",
+            "category": "DOMESTIC",
+            "wasteType": "Domestic Waste",
+            "volume": 60,
+            "unit": "ton",
+            "status": "COMPLETED",
+            "date": "2026-01-30",
+            "gps": null,
+            "outcomes": [
+                {
+                    "name": "Compost",
+                    "value": 45
+                },
+                {
+                    "name": "Alternative Fuel",
+                    "value": 30
+                },
+                {
+                    "name": "Biogas",
+                    "value": 15
+                },
+                {
+                    "name": "Landfill",
+                    "value": 10
+                }
+            ],
+            "photos": [
+                "/dummy/image1.jpg",
+                "/dummy/image2.jpg",
+                "/dummy/image3.jpg",
+                "/dummy/image4.jpg",
+                "/dummy/image5.jpg"
+            ]
+        },
+        {
+            "id": "12",
+            "site": "Jakarta Barat",
+            "vendor": "Pituku",
+            "category": "DOMESTIC",
+            "wasteType": "Domestic Waste",
+            "volume": 140,
+            "unit": "ton",
+            "status": "ON_PROGRESS",
+            "date": "2026-03-04",
+            "gps": null,
+            "outcomes": [
+                {
+                    "name": "Compost",
+                    "value": 45
+                },
+                {
+                    "name": "Alternative Fuel",
+                    "value": 30
+                },
+                {
+                    "name": "Biogas",
+                    "value": 15
+                },
+                {
+                    "name": "Landfill",
+                    "value": 10
+                }
+            ],
+            "photos": [
+                "/dummy/image1.jpg",
+                "/dummy/image2.jpg",
+                "/dummy/image3.jpg",
+                "/dummy/image4.jpg",
+                "/dummy/image5.jpg"
+            ]
+        },
+        {
+            "id": "13",
+            "site": "Jakarta Timur",
+            "vendor": "Pituku",
+            "category": "DOMESTIC",
+            "wasteType": "Domestic Waste",
+            "volume": 110,
+            "unit": "ton",
+            "status": "COMPLETED",
+            "date": "2026-02-18",
+            "gps": null,
+            "outcomes": [
+                {
+                    "name": "Compost",
+                    "value": 45
+                },
+                {
+                    "name": "Alternative Fuel",
+                    "value": 30
+                },
+                {
+                    "name": "Biogas",
+                    "value": 15
+                },
+                {
+                    "name": "Landfill",
+                    "value": 10
+                }
+            ],
+            "photos": [
+                "/dummy/image1.jpg",
+                "/dummy/image2.jpg",
+                "/dummy/image3.jpg",
+                "/dummy/image4.jpg",
+                "/dummy/image5.jpg"
+            ]
+        },
+        {
+            "id": "14",
+            "site": "Yogyakarta",
+            "vendor": "Pituku",
+            "category": "DOMESTIC",
+            "wasteType": "Domestic Waste",
+            "volume": 80,
+            "unit": "ton",
+            "status": "ON_PROGRESS",
+            "date": "2026-03-03",
+            "gps": null,
+            "outcomes": [
+                {
+                    "name": "Compost",
+                    "value": 45
+                },
+                {
+                    "name": "Alternative Fuel",
+                    "value": 30
+                },
+                {
+                    "name": "Biogas",
+                    "value": 15
+                },
+                {
+                    "name": "Landfill",
+                    "value": 10
+                }
+            ],
+            "photos": [
+                "/dummy/image1.jpg",
+                "/dummy/image2.jpg",
+                "/dummy/image3.jpg",
+                "/dummy/image4.jpg",
+                "/dummy/image5.jpg"
+            ]
+        },
+        {
+            "id": "15",
+            "site": "Malang",
+            "vendor": "Pituku",
+            "category": "DOMESTIC",
+            "wasteType": "Domestic Waste",
+            "volume": 70,
+            "unit": "ton",
+            "status": "COMPLETED",
+            "date": "2026-02-22",
+            "gps": null,
+            "outcomes": [
+                {
+                    "name": "Compost",
+                    "value": 45
+                },
+                {
+                    "name": "Alternative Fuel",
+                    "value": 30
+                },
+                {
+                    "name": "Biogas",
+                    "value": 15
+                },
+                {
+                    "name": "Landfill",
+                    "value": 10
+                }
+            ],
+            "photos": [
+                "/dummy/image1.jpg",
+                "/dummy/image2.jpg",
+                "/dummy/image3.jpg",
+                "/dummy/image4.jpg",
+                "/dummy/image5.jpg"
+            ]
+        },
+        {
+            "id": "16",
+            "site": "Medan",
+            "vendor": "Pituku",
+            "category": "DOMESTIC",
+            "wasteType": "Domestic Waste",
+            "volume": 130,
+            "unit": "ton",
+            "status": "ON_PROGRESS",
+            "date": "2026-03-05",
+            "gps": null,
+            "outcomes": [
+                {
+                    "name": "Compost",
+                    "value": 45
+                },
+                {
+                    "name": "Alternative Fuel",
+                    "value": 30
+                },
+                {
+                    "name": "Biogas",
+                    "value": 15
+                },
+                {
+                    "name": "Landfill",
+                    "value": 10
+                }
+            ],
+            "photos": [
+                "/dummy/image1.jpg",
+                "/dummy/image2.jpg",
+                "/dummy/image3.jpg",
+                "/dummy/image4.jpg",
+                "/dummy/image5.jpg"
+            ]
+        },
+        {
+            "id": "17",
+            "site": "Palembang",
+            "vendor": "Pituku",
+            "category": "DOMESTIC",
+            "wasteType": "Domestic Waste",
+            "volume": 100,
+            "unit": "ton",
+            "status": "COMPLETED",
+            "date": "2026-02-25",
+            "gps": null,
+            "outcomes": [
+                {
+                    "name": "Compost",
+                    "value": 45
+                },
+                {
+                    "name": "Alternative Fuel",
+                    "value": 30
+                },
+                {
+                    "name": "Biogas",
+                    "value": 15
+                },
+                {
+                    "name": "Landfill",
+                    "value": 10
+                }
+            ],
+            "photos": [
+                "/dummy/image1.jpg",
+                "/dummy/image2.jpg",
+                "/dummy/image3.jpg",
+                "/dummy/image4.jpg",
+                "/dummy/image5.jpg"
+            ]
+        },
+        {
+            "id": "18",
+            "site": "Makassar",
+            "vendor": "Pituku",
+            "category": "DOMESTIC",
+            "wasteType": "Domestic Waste",
+            "volume": 90,
+            "unit": "ton",
+            "status": "ON_PROGRESS",
+            "date": "2026-03-06",
+            "gps": null,
+            "outcomes": [
+                {
+                    "name": "Compost",
+                    "value": 45
+                },
+                {
+                    "name": "Alternative Fuel",
+                    "value": 30
+                },
+                {
+                    "name": "Biogas",
+                    "value": 15
+                },
+                {
+                    "name": "Landfill",
+                    "value": 10
+                }
+            ],
+            "photos": [
+                "/dummy/image1.jpg",
+                "/dummy/image2.jpg",
+                "/dummy/image3.jpg",
+                "/dummy/image4.jpg",
+                "/dummy/image5.jpg"
+            ]
+        }
+    ],
+    "sludgeSummary": {
+        "hazardous": 1500,
+        "nonHazardous": 2500,
+        "landfillDiversionRate": 2.72,
+        "complianceRate": 98.5
+    },
+    "sludgeTrends": [
+        {
+            "month": "Jan",
+            "hazardous": 120,
+            "nonHazardous": 240
+        },
+        {
+            "month": "Feb",
+            "hazardous": 350,
+            "nonHazardous": 470
+        },
+        {
+            "month": "Mar",
+            "hazardous": 300,
+            "nonHazardous": 420
+        },
+        {
+            "month": "Apr",
+            "hazardous": 400,
+            "nonHazardous": 520
+        },
+        {
+            "month": "May",
+            "hazardous": 450,
+            "nonHazardous": 570
+        },
+        {
+            "month": "Jun",
+            "hazardous": 480,
+            "nonHazardous": 600
+        },
+        {
+            "month": "Jul",
+            "hazardous": 500,
+            "nonHazardous": 620
+        },
+        {
+            "month": "Aug",
+            "hazardous": 520,
+            "nonHazardous": 640
+        },
+        {
+            "month": "Sep",
+            "hazardous": 550,
+            "nonHazardous": 670
+        },
+        {
+            "month": "Oct",
+            "hazardous": 580,
+            "nonHazardous": 700
+        },
+        {
+            "month": "Nov",
+            "hazardous": 600,
+            "nonHazardous": 720
+        },
+        {
+            "month": "Dec",
+            "hazardous": 620,
+            "nonHazardous": 740
+        }
+    ],
+    "monthlyWasteGeneration": [
+        {
+            "month": "Jan",
+            "domestic": 420,
+            "industrial": 280
+        },
+        {
+            "month": "Feb",
+            "domestic": 360,
+            "industrial": 180
+        },
+        {
+            "month": "Mar",
+            "domestic": 470,
+            "industrial": 310
+        },
+        {
+            "month": "Apr",
+            "domestic": 390,
+            "industrial": 300
+        },
+        {
+            "month": "May",
+            "domestic": 430,
+            "industrial": 280
+        },
+        {
+            "month": "Jun",
+            "domestic": 450,
+            "industrial": 190
+        },
+        {
+            "month": "Jul",
+            "domestic": 390,
+            "industrial": 230
+        },
+        {
+            "month": "Aug",
+            "domestic": 460,
+            "industrial": 320
+        },
+        {
+            "month": "Sep",
+            "domestic": 430,
+            "industrial": 260
+        },
+        {
+            "month": "Oct",
+            "domestic": 440,
+            "industrial": 220
+        },
+        {
+            "month": "Nov",
+            "domestic": 400,
+            "industrial": 250
+        },
+        {
+            "month": "Dec",
+            "domestic": 430,
+            "industrial": 290
+        }
+    ],
+    "domesticBreakdown": [
+        {
+            "type": "Food Waste",
+            "value": 80,
+            "category": "ORGANIC"
+        },
+        {
+            "type": "Garden Waste",
+            "value": 60,
+            "category": "ORGANIC"
+        },
+        {
+            "type": "Paper Waste",
+            "value": 350,
+            "category": "RECYCLABLE"
+        },
+        {
+            "type": "Plastic Waste",
+            "value": 150,
+            "category": "RECYCLABLE"
+        },
+        {
+            "type": "Smoking Waste",
+            "value": 90,
+            "category": "RESIDUAL"
+        },
+        {
+            "type": "Others",
+            "value": 40,
+            "category": "RESIDUAL"
+        }
+    ],
+    "sludgeDistribution": [
+        {
+            "type": "Hazardous",
+            "value": 60
+        },
+        {
+            "type": "Non-Hazardous",
+            "value": 40
+        }
+    ],
+    "domesticSummary": {
+        "organic": 140,
+        "recyclable": 100,
+        "residual": 130,
+        "landfillDiversion": 15.2
+    },
+    "domesticTrends": [
+        {
+            "month": "Jan",
+            "value": 120
+        },
+        {
+            "month": "Feb",
+            "value": 340
+        },
+        {
+            "month": "Mar",
+            "value": 300
+        },
+        {
+            "month": "Apr",
+            "value": 400
+        },
+        {
+            "month": "May",
+            "value": 450
+        },
+        {
+            "month": "Jun",
+            "value": 480
+        },
+        {
+            "month": "Jul",
+            "value": 500
+        },
+        {
+            "month": "Aug",
+            "value": 520
+        },
+        {
+            "month": "Sep",
+            "value": 550
+        },
+        {
+            "month": "Oct",
+            "value": 580
+        },
+        {
+            "month": "Nov",
+            "value": 600
+        },
+        {
+            "month": "Dec",
+            "value": 620
+        }
+    ],
+    "sites": [
+        {
+            "id": "1",
+            "name": "Jakarta Selatan"
+        },
+        {
+            "id": "2",
+            "name": "Cikarang"
+        },
+        {
+            "id": "3",
+            "name": "Depok"
+        },
+        {
+            "id": "4",
+            "name": "Bekasi"
+        }
+    ],
+    "vendors": [
+        {
+            "id": "1",
+            "name": "Pituku"
+        }
+    ],
+    "verifications": [
+        {
+            "id": "1",
+            "activityLogId": "1",
+            "stages": [
+                {
+                    "stage": 1,
+                    "action": "Data Ingest & Manifest Created",
+                    "timestamp": "2026-03-03T08:00:00.000Z",
+                    "tx_hash": "0x78f0ab4c41a62be1d5afb25dad0567340b164e2ee3335aebcaab09709f5e6a48"
+                },
+                {
+                    "stage": 2,
+                    "action": "Proses Pengangkutan (Transit)",
+                    "timestamp": "2026-03-03T10:00:00.000Z",
+                    "tx_hash": "0xf99d1d7c971d02c50b7f53390b759e0375a699753b885b8faf6e530ac78607c6"
+                }
+            ]
+        },
+        {
+            "id": "2",
+            "activityLogId": "2",
+            "stages": [
+                {
+                    "stage": 1,
+                    "action": "Data Ingest & Manifest Created",
+                    "timestamp": "2026-02-15T08:00:00.000Z",
+                    "tx_hash": "0x88ad52b059bbeeaee88748635d16e03deefafac18a34a766f85d9e0a360a1c64"
+                },
+                {
+                    "stage": 2,
+                    "action": "Proses Pengangkutan (Transit)",
+                    "timestamp": "2026-02-15T10:00:00.000Z",
+                    "tx_hash": "0xa548077140fec1a2ff10e251a9816407299a49453b7f216efa7fbfa544d32f83"
+                },
+                {
+                    "stage": 3,
+                    "action": "Tiba di Fasilitas & Processing",
+                    "timestamp": "2026-02-15T14:00:00.000Z",
+                    "tx_hash": "0x3334accd23ee93a6a554d4d6179a57936238bdd862b32f490cb17faf85fd80d0"
+                },
+                {
+                    "stage": 4,
+                    "action": "Selesai / Finalized",
+                    "timestamp": "2026-02-15T16:00:00.000Z",
+                    "tx_hash": "0x67202fe7cb6b951d9c351843211e2844eb36072b9d64b813537b17fc2e02b5d8"
+                }
+            ]
+        },
+        {
+            "id": "3",
+            "activityLogId": "3",
+            "stages": [
+                {
+                    "stage": 1,
+                    "action": "Data Ingest & Manifest Created",
+                    "timestamp": "2026-01-20T08:00:00.000Z",
+                    "tx_hash": "0x554173adb36bc4df8b406d032ca36b5aad5823bd6cce29a7d769d12dc9c6820f"
+                },
+                {
+                    "stage": 2,
+                    "action": "Proses Pengangkutan (Transit)",
+                    "timestamp": "2026-01-20T10:00:00.000Z",
+                    "tx_hash": "0x6e69a35e6908a741600009c5ed8f716be0280796939226bedd9d414ea6d7faec"
+                },
+                {
+                    "stage": 3,
+                    "action": "Tiba di Fasilitas & Processing",
+                    "timestamp": "2026-01-20T14:00:00.000Z",
+                    "tx_hash": "0x1e2c47bed579789479900817d44235afcfa9e86bdea009c7f63060dc70ddfe35"
+                },
+                {
+                    "stage": 4,
+                    "action": "Selesai / Finalized",
+                    "timestamp": "2026-01-20T16:00:00.000Z",
+                    "tx_hash": "0x8020c430ca8cff631515e18cb1a8210190fabdba031ab77bf2a5f39458a2f554"
+                }
+            ]
+        },
+        {
+            "id": "4",
+            "activityLogId": "4",
+            "stages": [
+                {
+                    "stage": 1,
+                    "action": "Data Ingest & Manifest Created",
+                    "timestamp": "2026-03-01T08:00:00.000Z",
+                    "tx_hash": "0xa54bce3139712af4523073eeb66a15a442762ee043bee2f8a763c6725ba8d548"
+                },
+                {
+                    "stage": 2,
+                    "action": "Proses Pengangkutan (Transit)",
+                    "timestamp": "2026-03-01T10:00:00.000Z",
+                    "tx_hash": "0x0fc1633467d69a5adeb875e55d7a5107b44163395765299b6d1dbde4b84e72c0"
+                }
+            ]
+        },
+        {
+            "id": "5",
+            "activityLogId": "5",
+            "stages": [
+                {
+                    "stage": 1,
+                    "action": "Data Ingest & Manifest Created",
+                    "timestamp": "2026-02-05T08:00:00.000Z",
+                    "tx_hash": "0xc00c509e7b516530225878e69bb27e24ffc567ebc802d4cfe650f5533127dabc"
+                },
+                {
+                    "stage": 2,
+                    "action": "Proses Pengangkutan (Transit)",
+                    "timestamp": "2026-02-05T10:00:00.000Z",
+                    "tx_hash": "0x185a1754a8afcc040121414b28c716dcb969f8108604a4062786ec42455b0ae6"
+                },
+                {
+                    "stage": 3,
+                    "action": "Tiba di Fasilitas & Processing",
+                    "timestamp": "2026-02-05T14:00:00.000Z",
+                    "tx_hash": "0xdf8f63a77337e27d210f4fa3d3665541517c8e483b8a54416b2223fddfa8040f"
+                },
+                {
+                    "stage": 4,
+                    "action": "Selesai / Finalized",
+                    "timestamp": "2026-02-05T16:00:00.000Z",
+                    "tx_hash": "0x16e64d8df2ed924d43ebfbe2c078a818d9611c119460e08b201a0be52be2f5b4"
+                }
+            ]
+        },
+        {
+            "id": "6",
+            "activityLogId": "6",
+            "stages": [
+                {
+                    "stage": 1,
+                    "action": "Data Ingest & Manifest Created",
+                    "timestamp": "2026-03-04T08:00:00.000Z",
+                    "tx_hash": "0xa5b0567897bc77bd253a5def1167f50aad411083dbf2f14ce9af6731e4fc71c1"
+                },
+                {
+                    "stage": 2,
+                    "action": "Proses Pengangkutan (Transit)",
+                    "timestamp": "2026-03-04T10:00:00.000Z",
+                    "tx_hash": "0xba871f7e66f5219754168c7fd796316097012d499fce378093a7d2a641b80c29"
+                }
+            ]
+        },
+        {
+            "id": "7",
+            "activityLogId": "7",
+            "stages": [
+                {
+                    "stage": 1,
+                    "action": "Data Ingest & Manifest Created",
+                    "timestamp": "2026-02-28T08:00:00.000Z",
+                    "tx_hash": "0xff6517870d01a9be2c1b48f770ccce0ac3f4b42fe17c196e737a66148ddad871"
+                },
+                {
+                    "stage": 2,
+                    "action": "Proses Pengangkutan (Transit)",
+                    "timestamp": "2026-02-28T10:00:00.000Z",
+                    "tx_hash": "0xc8eeff797eaad64ba9dd269f6ecf4ff248453de0ed7e1a66a3d1a4ba88590235"
+                },
+                {
+                    "stage": 3,
+                    "action": "Tiba di Fasilitas & Processing",
+                    "timestamp": "2026-02-28T14:00:00.000Z",
+                    "tx_hash": "0xd879c208dab58cac85d4e1f2ebf4d05b48804bce28079e278b67078d1d22e277"
+                },
+                {
+                    "stage": 4,
+                    "action": "Selesai / Finalized",
+                    "timestamp": "2026-02-28T16:00:00.000Z",
+                    "tx_hash": "0x0a9429a06f5fe6e7e962786da6131b02a6c0774cf333ab64f4200a6984361ee9"
+                }
+            ]
+        },
+        {
+            "id": "8",
+            "activityLogId": "8",
+            "stages": [
+                {
+                    "stage": 1,
+                    "action": "Data Ingest & Manifest Created",
+                    "timestamp": "2026-03-02T08:00:00.000Z",
+                    "tx_hash": "0x6e9b1e32b74712a6d2895c3508d214804436be09efbe15b6c612863b8689ae02"
+                },
+                {
+                    "stage": 2,
+                    "action": "Proses Pengangkutan (Transit)",
+                    "timestamp": "2026-03-02T10:00:00.000Z",
+                    "tx_hash": "0x198e478dfc831aba74c1125984f0d1530d3ff15cb4c7959ff8970937fb970217"
+                }
+            ]
+        },
+        {
+            "id": "9",
+            "activityLogId": "9",
+            "stages": [
+                {
+                    "stage": 1,
+                    "action": "Data Ingest & Manifest Created",
+                    "timestamp": "2026-02-10T08:00:00.000Z",
+                    "tx_hash": "0xa24e5ac348910cb46092a38c2da97b5212b89c16d7bf275b2b0e9270d6dbc6fd"
+                },
+                {
+                    "stage": 2,
+                    "action": "Proses Pengangkutan (Transit)",
+                    "timestamp": "2026-02-10T10:00:00.000Z",
+                    "tx_hash": "0x636eedeb944ea7325558df2017368b198fcd136630337cf3ad135d60dba718d8"
+                },
+                {
+                    "stage": 3,
+                    "action": "Tiba di Fasilitas & Processing",
+                    "timestamp": "2026-02-10T14:00:00.000Z",
+                    "tx_hash": "0x53584555cd384b2d6600b98693260e13af9fbe91e8af7b5070c951cb2fa2cc97"
+                },
+                {
+                    "stage": 4,
+                    "action": "Selesai / Finalized",
+                    "timestamp": "2026-02-10T16:00:00.000Z",
+                    "tx_hash": "0x8f9e7ce35e146c8c13809a3e20a781543d8968c5d3b0bc00601be4faf5e89958"
+                }
+            ]
+        },
+        {
+            "id": "10",
+            "activityLogId": "10",
+            "stages": [
+                {
+                    "stage": 1,
+                    "action": "Data Ingest & Manifest Created",
+                    "timestamp": "2026-03-02T08:00:00.000Z",
+                    "tx_hash": "0x3a8dc16e741a92b6de5117ecc98dbf65d239d3e56cad0678f66d0a0e19a9d558"
+                },
+                {
+                    "stage": 2,
+                    "action": "Proses Pengangkutan (Transit)",
+                    "timestamp": "2026-03-02T10:00:00.000Z",
+                    "tx_hash": "0x9d3055c3058fcf2a26613e7bce557b4391eddbe17d81baf1f277ccd5af1177a0"
+                }
+            ]
+        },
+        {
+            "id": "11",
+            "activityLogId": "11",
+            "stages": [
+                {
+                    "stage": 1,
+                    "action": "Data Ingest & Manifest Created",
+                    "timestamp": "2026-01-30T08:00:00.000Z",
+                    "tx_hash": "0xc65c840d605b209c4129e7f1e53991596c484b6572445b26ed4b73b22085a438"
+                },
+                {
+                    "stage": 2,
+                    "action": "Proses Pengangkutan (Transit)",
+                    "timestamp": "2026-01-30T10:00:00.000Z",
+                    "tx_hash": "0x4a2360b86ef64afd2813ba9e019ff862da9b167d0210a8e8788b73e3cc86c95b"
+                },
+                {
+                    "stage": 3,
+                    "action": "Tiba di Fasilitas & Processing",
+                    "timestamp": "2026-01-30T14:00:00.000Z",
+                    "tx_hash": "0xb8c777c7e807ae46cc338a97a7edb5288f6ac6b9ca4b42c27380cb0e8ab248b5"
+                },
+                {
+                    "stage": 4,
+                    "action": "Selesai / Finalized",
+                    "timestamp": "2026-01-30T16:00:00.000Z",
+                    "tx_hash": "0x6e0e72f57099e81403aedd50b0cf22d9bc75d1bfb4954059493170c540b2073c"
+                }
+            ]
+        },
+        {
+            "id": "12",
+            "activityLogId": "12",
+            "stages": [
+                {
+                    "stage": 1,
+                    "action": "Data Ingest & Manifest Created",
+                    "timestamp": "2026-03-04T08:00:00.000Z",
+                    "tx_hash": "0xfad185c95a604e09807e14df906c9a62171b4f10d81b3d02fd0b44f772b648da"
+                },
+                {
+                    "stage": 2,
+                    "action": "Proses Pengangkutan (Transit)",
+                    "timestamp": "2026-03-04T10:00:00.000Z",
+                    "tx_hash": "0xdaff17c50bb1fc83c4f15d93b833bd4e38c4c7001283ed475c137ac57297efc9"
+                }
+            ]
+        },
+        {
+            "id": "13",
+            "activityLogId": "13",
+            "stages": [
+                {
+                    "stage": 1,
+                    "action": "Data Ingest & Manifest Created",
+                    "timestamp": "2026-02-18T08:00:00.000Z",
+                    "tx_hash": "0xa3c8c30dfb8b411a69a2c92c1eba76be1ee7d383048d9ff18aa6655cad781388"
+                },
+                {
+                    "stage": 2,
+                    "action": "Proses Pengangkutan (Transit)",
+                    "timestamp": "2026-02-18T10:00:00.000Z",
+                    "tx_hash": "0xeb0ce961b809fe5900f8020b747ea5b9599e259668a5487c3f6318ef6f3fd672"
+                },
+                {
+                    "stage": 3,
+                    "action": "Tiba di Fasilitas & Processing",
+                    "timestamp": "2026-02-18T14:00:00.000Z",
+                    "tx_hash": "0x91d703b8f6f6b6fecb82d3886484f3fd4d32da071e5e9579ffada28f76f04d5c"
+                },
+                {
+                    "stage": 4,
+                    "action": "Selesai / Finalized",
+                    "timestamp": "2026-02-18T16:00:00.000Z",
+                    "tx_hash": "0x57cc4ae02df922e86b471508737d4031de310ce09de3b8d8ceb6d96a84cb0277"
+                }
+            ]
+        },
+        {
+            "id": "14",
+            "activityLogId": "14",
+            "stages": [
+                {
+                    "stage": 1,
+                    "action": "Data Ingest & Manifest Created",
+                    "timestamp": "2026-03-03T08:00:00.000Z",
+                    "tx_hash": "0x53efe1eaae7c967528cc7ab86ec4d18660c7a9a69a49c5c047ed507024f2684b"
+                },
+                {
+                    "stage": 2,
+                    "action": "Proses Pengangkutan (Transit)",
+                    "timestamp": "2026-03-03T10:00:00.000Z",
+                    "tx_hash": "0x139bfc531af9095a6c8912e46beb9845f3aa8d417908fe8ebf4ea5de381e5dea"
+                }
+            ]
+        },
+        {
+            "id": "15",
+            "activityLogId": "15",
+            "stages": [
+                {
+                    "stage": 1,
+                    "action": "Data Ingest & Manifest Created",
+                    "timestamp": "2026-02-22T08:00:00.000Z",
+                    "tx_hash": "0xe89df1019060e6af32c8740864bde749f908873aad87f5e49b87d547fd0b75df"
+                },
+                {
+                    "stage": 2,
+                    "action": "Proses Pengangkutan (Transit)",
+                    "timestamp": "2026-02-22T10:00:00.000Z",
+                    "tx_hash": "0xf908aa8aa1b82f359d6d7fdf72de2a56b0a6abec2f05e5e4b7135e8c25cc2bcb"
+                },
+                {
+                    "stage": 3,
+                    "action": "Tiba di Fasilitas & Processing",
+                    "timestamp": "2026-02-22T14:00:00.000Z",
+                    "tx_hash": "0xb6156463e4a92736cb830debb519706186537b3916b7030f09fe6e62835dc998"
+                },
+                {
+                    "stage": 4,
+                    "action": "Selesai / Finalized",
+                    "timestamp": "2026-02-22T16:00:00.000Z",
+                    "tx_hash": "0x17f9918d75a65f47b99ce1f2df975c44a619cb9b1c029f06632843b399bdbf8c"
+                }
+            ]
+        },
+        {
+            "id": "16",
+            "activityLogId": "16",
+            "stages": [
+                {
+                    "stage": 1,
+                    "action": "Data Ingest & Manifest Created",
+                    "timestamp": "2026-03-05T08:00:00.000Z",
+                    "tx_hash": "0x71d296f9069999196ec2872be2088b0ed5aea486b14e43a40f53475184429859"
+                },
+                {
+                    "stage": 2,
+                    "action": "Proses Pengangkutan (Transit)",
+                    "timestamp": "2026-03-05T10:00:00.000Z",
+                    "tx_hash": "0x1a18a3af9c8a4da5cb3aecd9bfffd1931c5dcaca33049002dcd30480c194c897"
+                }
+            ]
+        },
+        {
+            "id": "17",
+            "activityLogId": "17",
+            "stages": [
+                {
+                    "stage": 1,
+                    "action": "Data Ingest & Manifest Created",
+                    "timestamp": "2026-02-25T08:00:00.000Z",
+                    "tx_hash": "0x9485177665033e5fc007f5a95bfae31d7702c9eb87388cb9accfdafa4a424f95"
+                },
+                {
+                    "stage": 2,
+                    "action": "Proses Pengangkutan (Transit)",
+                    "timestamp": "2026-02-25T10:00:00.000Z",
+                    "tx_hash": "0x54fee1843345441e7cbf813db96c2f38077ba6f75eed3d2a2542924519de1e25"
+                },
+                {
+                    "stage": 3,
+                    "action": "Tiba di Fasilitas & Processing",
+                    "timestamp": "2026-02-25T14:00:00.000Z",
+                    "tx_hash": "0x4d52250628da17e2eb27b57d4dfe9126d3263a4d20a1327ba006703cfeb981f0"
+                },
+                {
+                    "stage": 4,
+                    "action": "Selesai / Finalized",
+                    "timestamp": "2026-02-25T16:00:00.000Z",
+                    "tx_hash": "0x8a5d5ee0bf59b73c8743537d299d2c584c232b4020c09a2f473212f7fc612f65"
+                }
+            ]
+        },
+        {
+            "id": "18",
+            "activityLogId": "18",
+            "stages": [
+                {
+                    "stage": 1,
+                    "action": "Data Ingest & Manifest Created",
+                    "timestamp": "2026-03-06T08:00:00.000Z",
+                    "tx_hash": "0x260f32b5e9fc7d777c6343542125cbc3ee913d17a41bd5bb3091f1b75d3e6e6d"
+                },
+                {
+                    "stage": 2,
+                    "action": "Proses Pengangkutan (Transit)",
+                    "timestamp": "2026-03-06T10:00:00.000Z",
+                    "tx_hash": "0xa9ac922021e6585fe54ac88b85ae45d271f97963d643a5652b4049b46b9ad31e"
+                }
+            ]
+        }
+    ],
+    "facilities": [
+        {
+            "id": "leaderboard",
+            "data": [
+                {
+                    "site_name": "Cikarang Manufacturing",
+                    "facility_type": "factory",
+                    "total_volume": 4200
+                },
+                {
+                    "site_name": "Cilegon Factory",
+                    "facility_type": "factory",
+                    "total_volume": 3800
+                },
+                {
+                    "site_name": "Jakarta Head Office",
+                    "facility_type": "office",
+                    "total_volume": 3000
+                },
+                {
+                    "site_name": "Tangerang Office",
+                    "facility_type": "office",
+                    "total_volume": 3500
+                },
+                {
+                    "site_name": "Bekasi Working Site",
+                    "facility_type": "office",
+                    "total_volume": 2600
+                }
+            ]
+        },
+        {
+            "id": 1,
+            "facility_name": "Pabrik Bekasi",
+            "facility_location": "Bekasi",
+            "vendor_name": "Mock Vendor",
+            "assign_sites_pic": "mock@example.com",
+            "assign_vendor_pic": "mock_vendor@example.com",
+            "site_name": "Pabrik Bekasi",
+            "location": "Bekasi",
+            "province": "Bekasi",
+            "vendor": "-",
+            "facility_type": "Factory",
+            "status": true,
+            "contribution": 35600,
+            "pic_site": {
+                "id": 1,
+                "name": "Pabrik User",
+                "email": "pabrik@example.com"
+            },
+            "pic_vendor": {
+                "id": 2,
+                "name": "Vendor User",
+                "email": "vendor@example.com"
+            },
+            "totalSludgeB3": 1250,
+            "totalSludgeNonB3": 2300,
+            "landfillDiversion": 98.2,
+            "trends": [
+                {
+                    "month": "Jan",
+                    "hazardous": 120,
+                    "nonHazardous": 240
+                },
+                {
+                    "month": "Feb",
+                    "hazardous": 350,
+                    "nonHazardous": 470
+                },
+                {
+                    "month": "Mar",
+                    "hazardous": 300,
+                    "nonHazardous": 420
+                },
+                {
+                    "month": "Apr",
+                    "hazardous": 400,
+                    "nonHazardous": 520
+                },
+                {
+                    "month": "May",
+                    "hazardous": 450,
+                    "nonHazardous": 570
+                },
+                {
+                    "month": "Jun",
+                    "hazardous": 480,
+                    "nonHazardous": 600
+                },
+                {
+                    "month": "Jul",
+                    "hazardous": 500,
+                    "nonHazardous": 620
+                },
+                {
+                    "month": "Aug",
+                    "hazardous": 520,
+                    "nonHazardous": 640
+                },
+                {
+                    "month": "Sep",
+                    "hazardous": 550,
+                    "nonHazardous": 670
+                },
+                {
+                    "month": "Oct",
+                    "hazardous": 580,
+                    "nonHazardous": 700
+                },
+                {
+                    "month": "Nov",
+                    "hazardous": 600,
+                    "nonHazardous": 720
+                },
+                {
+                    "month": "Dec",
+                    "hazardous": 620,
+                    "nonHazardous": 740
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "facility_name": "Jakarta Headquarters",
+            "facility_location": "Jakarta",
+            "vendor_name": "Mock Vendor",
+            "assign_sites_pic": "mock@example.com",
+            "assign_vendor_pic": "mock_vendor@example.com",
+            "site_name": "Jakarta Headquarters",
+            "location": "Jakarta",
+            "province": "Jakarta",
+            "vendor": "-",
+            "facility_type": "Office",
+            "status": true,
+            "contribution": 3500,
+            "pic_site": {
+                "id": 1,
+                "name": "Pabrik User",
+                "email": "pabrik@example.com"
+            },
+            "pic_vendor": {
+                "id": 2,
+                "name": "Vendor User",
+                "email": "vendor@example.com"
+            },
+            "totalSludgeB3": 150,
+            "totalSludgeNonB3": 400,
+            "landfillDiversion": 95,
+            "trends": [
+                {
+                    "month": "Jan",
+                    "hazardous": 20,
+                    "nonHazardous": 40
+                },
+                {
+                    "month": "Feb",
+                    "hazardous": 50,
+                    "nonHazardous": 70
+                },
+                {
+                    "month": "Mar",
+                    "hazardous": 30,
+                    "nonHazardous": 60
+                },
+                {
+                    "month": "Apr",
+                    "hazardous": 40,
+                    "nonHazardous": 80
+                },
+                {
+                    "month": "May",
+                    "hazardous": 45,
+                    "nonHazardous": 90
+                },
+                {
+                    "month": "Jun",
+                    "hazardous": 48,
+                    "nonHazardous": 100
+                },
+                {
+                    "month": "Jul",
+                    "hazardous": 50,
+                    "nonHazardous": 120
+                },
+                {
+                    "month": "Aug",
+                    "hazardous": 52,
+                    "nonHazardous": 140
+                },
+                {
+                    "month": "Sep",
+                    "hazardous": 55,
+                    "nonHazardous": 170
+                },
+                {
+                    "month": "Oct",
+                    "hazardous": 58,
+                    "nonHazardous": 200
+                },
+                {
+                    "month": "Nov",
+                    "hazardous": 60,
+                    "nonHazardous": 220
+                },
+                {
+                    "month": "Dec",
+                    "hazardous": 62,
+                    "nonHazardous": 240
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "facility_name": "Pabrik Bekasi",
+            "facility_location": "Bandung",
+            "vendor_name": "Mock Vendor",
+            "assign_sites_pic": "mock@example.com",
+            "assign_vendor_pic": "mock_vendor@example.com",
+            "site_name": "Pabrik Bekasi",
+            "location": "Bandung",
+            "province": "Bandung",
+            "vendor": "-",
+            "facility_type": "Factory",
+            "status": true,
+            "contribution": 1600,
+            "pic_site": {
+                "id": 1,
+                "name": "Pabrik User",
+                "email": "pabrik@example.com"
+            },
+            "pic_vendor": {
+                "id": 2,
+                "name": "Vendor User",
+                "email": "vendor@example.com"
+            },
+            "totalSludgeB3": 800,
+            "totalSludgeNonB3": 1200,
+            "landfillDiversion": 97.5,
+            "trends": [
+                {
+                    "month": "Jan",
+                    "hazardous": 80,
+                    "nonHazardous": 120
+                },
+                {
+                    "month": "Feb",
+                    "hazardous": 150,
+                    "nonHazardous": 270
+                },
+                {
+                    "month": "Mar",
+                    "hazardous": 100,
+                    "nonHazardous": 220
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "facility_name": "Cikarang Manufacturing",
+            "facility_location": "Cikarang",
+            "vendor_name": "Mock Vendor",
+            "assign_sites_pic": "mock@example.com",
+            "assign_vendor_pic": "mock_vendor@example.com",
+            "site_name": "Cikarang Manufacturing",
+            "location": "Cikarang",
+            "province": "Cikarang",
+            "vendor": "-",
+            "facility_type": "Factory",
+            "status": true,
+            "contribution": 600,
+            "pic_site": {
+                "id": 1,
+                "name": "Pabrik User",
+                "email": "pabrik@example.com"
+            },
+            "pic_vendor": {
+                "id": 2,
+                "name": "Vendor User",
+                "email": "vendor@example.com"
+            },
+            "totalSludgeB3": 400,
+            "totalSludgeNonB3": 500,
+            "landfillDiversion": 96,
+            "trends": [
+                {
+                    "month": "Jan",
+                    "hazardous": 40,
+                    "nonHazardous": 50
+                },
+                {
+                    "month": "Feb",
+                    "hazardous": 100,
+                    "nonHazardous": 150
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "facility_name": "Cilegon Factory",
+            "facility_location": "Cilegon",
+            "vendor_name": "Mock Vendor",
+            "assign_sites_pic": "mock@example.com",
+            "assign_vendor_pic": "mock_vendor@example.com",
+            "site_name": "Cilegon Factory",
+            "location": "Cilegon",
+            "province": "Cilegon",
+            "vendor": "-",
+            "facility_type": "Office",
+            "status": true,
+            "contribution": 550,
+            "pic_site": {
+                "id": 1,
+                "name": "Pabrik User",
+                "email": "pabrik@example.com"
+            },
+            "pic_vendor": {
+                "id": 2,
+                "name": "Vendor User",
+                "email": "vendor@example.com"
+            },
+            "totalSludgeB3": 250,
+            "totalSludgeNonB3": 300,
+            "landfillDiversion": 94.5,
+            "trends": [
+                {
+                    "month": "Jan",
+                    "hazardous": 25,
+                    "nonHazardous": 30
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "facility_name": "Tangerang Office",
+            "facility_location": "Tangerang",
+            "vendor_name": "Mock Vendor",
+            "assign_sites_pic": "mock@example.com",
+            "assign_vendor_pic": "mock_vendor@example.com",
+            "site_name": "Tangerang Office",
+            "location": "Tangerang",
+            "province": "Tangerang",
+            "vendor": "-",
+            "facility_type": "Office",
+            "status": true,
+            "contribution": 300,
+            "pic_site": {
+                "id": 1,
+                "name": "Pabrik User",
+                "email": "pabrik@example.com"
+            },
+            "pic_vendor": {
+                "id": 2,
+                "name": "Vendor User",
+                "email": "vendor@example.com"
+            },
+            "totalSludgeB3": 100,
+            "totalSludgeNonB3": 200,
+            "landfillDiversion": 93,
+            "trends": [
+                {
+                    "month": "Jan",
+                    "hazardous": 10,
+                    "nonHazardous": 20
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "facility_name": "Cikarang Factory",
+            "facility_location": "Cikarang",
+            "vendor_name": "Mock Vendor",
+            "assign_sites_pic": "mock@example.com",
+            "assign_vendor_pic": "mock_vendor@example.com",
+            "site_name": "Cikarang Factory",
+            "location": "Cikarang",
+            "province": "Cikarang",
+            "vendor": "-",
+            "facility_type": "Office",
+            "status": true,
+            "contribution": 156,
+            "pic_site": {
+                "id": 1,
+                "name": "Pabrik User",
+                "email": "pabrik@example.com"
+            },
+            "pic_vendor": {
+                "id": 2,
+                "name": "Vendor User",
+                "email": "vendor@example.com"
+            },
+            "totalSludgeB3": 50,
+            "totalSludgeNonB3": 106,
+            "landfillDiversion": 92.5,
+            "trends": [
+                {
+                    "month": "Jan",
+                    "hazardous": 5,
+                    "nonHazardous": 11
+                }
+            ]
+        },
+        {
+            "id": 8,
+            "facility_name": "Bekasi Working Space",
+            "facility_location": "Bekasi",
+            "vendor_name": "Mock Vendor",
+            "assign_sites_pic": "mock@example.com",
+            "assign_vendor_pic": "mock_vendor@example.com",
+            "site_name": "Bekasi Working Space",
+            "location": "Bekasi",
+            "province": "Bekasi",
+            "vendor": "-",
+            "facility_type": "Office",
+            "status": true,
+            "contribution": 120,
+            "pic_site": {
+                "id": 1,
+                "name": "Pabrik User",
+                "email": "pabrik@example.com"
+            },
+            "pic_vendor": {
+                "id": 2,
+                "name": "Vendor User",
+                "email": "vendor@example.com"
+            },
+            "totalSludgeB3": 40,
+            "totalSludgeNonB3": 80,
+            "landfillDiversion": 91,
+            "trends": [
+                {
+                    "month": "Jan",
+                    "hazardous": 4,
+                    "nonHazardous": 8
+                }
+            ]
+        }
+    ],
+    "mobileNotifications": [
+        {
+            "id": 1,
+            "type": "NEW_PICKUP",
+            "role": "vendor",
+            "isInbox": false,
+            "wasteType": "Sludge B3",
+            "site": "Bekasi",
+            "volume": 120,
+            "unit": "Ton",
+            "hasAction": true
+        },
+        {
+            "id": 2,
+            "type": "NEW_PICKUP",
+            "role": "vendor",
+            "isInbox": false,
+            "wasteType": "Sludge B3",
+            "site": "Bekasi",
+            "volume": 120,
+            "unit": "Ton"
+        },
+        {
+            "id": 3,
+            "type": "NEW_PICKUP",
+            "role": "vendor",
+            "isInbox": false,
+            "wasteType": "Sludge B3",
+            "site": "Bekasi",
+            "volume": 120,
+            "unit": "Ton"
+        },
+        {
+            "id": 4,
+            "type": "NEW_PICKUP",
+            "role": "vendor",
+            "isInbox": false,
+            "wasteType": "Sludge B3",
+            "site": "Bekasi",
+            "volume": 120,
+            "unit": "Ton"
+        },
+        {
+            "id": 5,
+            "type": "NEW_PICKUP",
+            "role": "vendor",
+            "isInbox": false,
+            "wasteType": "Sludge B3",
+            "site": "Bekasi",
+            "volume": 120,
+            "unit": "Ton"
+        },
+        {
+            "id": 6,
+            "type": "NEW_PICKUP",
+            "role": "vendor",
+            "isInbox": false,
+            "wasteType": "Sludge B3",
+            "site": "Bekasi",
+            "volume": 120,
+            "unit": "Ton"
+        },
+        {
+            "id": 7,
+            "type": "NEW_PICKUP",
+            "role": "vendor",
+            "isInbox": false,
+            "wasteType": "Sludge B3",
+            "site": "Bekasi",
+            "volume": 120,
+            "unit": "Ton"
+        },
+        {
+            "id": 8,
+            "type": "NEW_PICKUP",
+            "role": "vendor",
+            "isInbox": true,
+            "wasteType": "Sludge B3",
+            "site": "Bekasi",
+            "volume": 120,
+            "unit": "Ton",
+            "hasAction": true
+        },
+        {
+            "id": 9,
+            "type": "NEW_PICKUP",
+            "role": "vendor",
+            "isInbox": true,
+            "wasteType": "Sludge B3",
+            "site": "Bekasi",
+            "volume": 120,
+            "unit": "Ton"
+        },
+        {
+            "id": 10,
+            "type": "REQUEST_SUCCESS",
+            "role": "office",
+            "isInbox": true,
+            "wasteType": "Sludge B3",
+            "volume": 1000,
+            "unit": "Ton"
+        },
+        {
+            "id": 11,
+            "type": "REQUEST_SUCCESS",
+            "role": "office",
+            "isInbox": true,
+            "wasteType": "Sludge B3",
+            "volume": 1000,
+            "unit": "Ton"
+        },
+        {
+            "id": 12,
+            "type": "REQUEST_SUCCESS",
+            "role": "office",
+            "isInbox": true,
+            "wasteType": "Sludge B3",
+            "volume": 1000,
+            "unit": "Ton"
+        },
+        {
+            "id": 13,
+            "type": "REQUEST_SUCCESS",
+            "role": "office",
+            "isInbox": true,
+            "wasteType": "Sludge B3",
+            "volume": 1000,
+            "unit": "Ton"
+        },
+        {
+            "id": 14,
+            "type": "REQUEST_SUCCESS",
+            "role": "office",
+            "isInbox": true,
+            "wasteType": "Sludge B3",
+            "volume": 1000,
+            "unit": "Ton"
+        },
+        {
+            "id": 15,
+            "type": "REQUEST_SUCCESS",
+            "role": "office",
+            "isInbox": true,
+            "wasteType": "Sludge B3",
+            "volume": 1000,
+            "unit": "Ton"
+        },
+        {
+            "id": 16,
+            "type": "REQUEST_SUCCESS",
+            "role": "pabrik",
+            "isInbox": true,
+            "wasteType": "Sludge B3",
+            "volume": 1000,
+            "unit": "Ton"
+        },
+        {
+            "id": 17,
+            "type": "REQUEST_SUCCESS",
+            "role": "pabrik",
+            "isInbox": true,
+            "wasteType": "Sludge B3",
+            "volume": 1000,
+            "unit": "Ton"
+        },
+        {
+            "id": 18,
+            "type": "REQUEST_SUCCESS",
+            "role": "pabrik",
+            "isInbox": true,
+            "wasteType": "Sludge B3",
+            "volume": 1000,
+            "unit": "Ton"
+        },
+        {
+            "id": 19,
+            "type": "REQUEST_SUCCESS",
+            "role": "pabrik",
+            "isInbox": true,
+            "wasteType": "Sludge B3",
+            "volume": 1000,
+            "unit": "Ton"
+        },
+        {
+            "id": 20,
+            "type": "REQUEST_SUCCESS",
+            "role": "pabrik",
+            "isInbox": true,
+            "wasteType": "Sludge B3",
+            "volume": 1000,
+            "unit": "Ton"
+        },
+        {
+            "id": 21,
+            "type": "REQUEST_SUCCESS",
+            "role": "pabrik",
+            "isInbox": true,
+            "wasteType": "Sludge B3",
+            "volume": 1000,
+            "unit": "Ton"
+        }
+    ],
+    "mobileHistories": [
+        {
+            "id": "REQ-260427-L01-008",
+            "date": "27 April 2026",
+            "variant": "dalam-proses",
+            "role": "office",
+            "current_stage": 2
+        },
+        {
+            "id": "REQ-260420-L01-007",
+            "date": "20 April 2026",
+            "variant": "selesai",
+            "role": "office"
+        },
+        {
+            "id": "REQ-260401-L01-006",
+            "date": "01 April 2026",
+            "variant": "selesai",
+            "role": "office"
+        },
+        {
+            "id": "REQ-260427-L01-008",
+            "date": "27 April 2026",
+            "variant": "dalam-proses",
+            "role": "pabrik",
+            "current_stage": 2
+        },
+        {
+            "id": "REQ-260420-L01-007",
+            "date": "20 April 2026",
+            "variant": "selesai",
+            "role": "pabrik"
+        },
+        {
+            "id": "REQ-260401-L01-006",
+            "date": "01 April 2026",
+            "variant": "selesai",
+            "role": "pabrik"
+        },
+        {
+            "id": "SB3-260420-P01-007",
+            "date": "20 April 2026",
+            "variant": "selesai",
+            "role": "vendor"
+        },
+        {
+            "id": "SB3-260427-P01-008",
+            "date": "27 April 2026",
+            "variant": "dalam-proses",
+            "role": "vendor",
+            "current_stage": 1
+        },
+        {
+            "id": "SB3-260401-P01-006",
+            "date": "01 April 2026",
+            "variant": "selesai",
+            "role": "vendor"
+        },
+        {
+            "id": "SB3-260429-P03-010",
+            "date": "29 April 2026",
+            "variant": "dalam-proses",
+            "role": "vendor",
+            "current_stage": 3
+        },
+        {
+            "id": "SB3-260428-P02-009",
+            "date": "28 April 2026",
+            "variant": "dalam-proses",
+            "role": "vendor",
+            "current_stage": 2
+        }
+    ],
+    "inboxData": [
+        {
+            "id": 1,
+            "type": "PROCESSING",
+            "wasteType": "Sludge B3",
+            "volume": 1000,
+            "unit": "Ton",
+            "createdAt": "2026-06-23T00:00:00.000Z"
+        },
+        {
+            "id": 2,
+            "type": "ON_THE_WAY",
+            "wasteType": "Sludge B3",
+            "volume": 1000,
+            "unit": "Ton",
+            "createdAt": "2026-06-22T23:00:00.000Z"
+        },
+        {
+            "id": 3,
+            "type": "ARRIVED",
+            "wasteType": "Sludge B3",
+            "volume": 1000,
+            "unit": "Ton",
+            "createdAt": "2026-06-22T22:00:00.000Z"
+        },
+        {
+            "id": 4,
+            "type": "COMPLETED",
+            "wasteType": "Sludge B3",
+            "volume": 1000,
+            "unit": "Ton",
+            "createdAt": "2026-06-22T00:00:00.000Z"
+        }
+    ],
+    "mobileHistoryDetails": [
+        {
+            "id": "REQ-260420-L01-007",
+            "vendorName": "PT. Pituku",
+            "location": "Jl. Jakarta Pusat SCBD",
+            "sludgeType": "Domestik",
+            "volumeBefore": 645,
+            "resultType": "Beragam",
+            "chartData": [
+                {
+                    "name": "Compost",
+                    "value": 290.25,
+                    "color": "#78C485"
+                },
+                {
+                    "name": "Alternative Fuel",
+                    "value": 193.5,
+                    "color": "#88C9F9"
+                },
+                {
+                    "name": "biogas",
+                    "value": 96.75,
+                    "color": "#FCD876"
+                },
+                {
+                    "name": "Landfill",
+                    "value": 64.5,
+                    "color": "#F19A9B"
+                }
+            ],
+            "photos": [
+                {
+                    "label": "Sebelum Diolah",
+                    "url": "/dummy/pengangkutan.webp"
+                },
+                {
+                    "label": "Penimbangan",
+                    "url": "/dummy/penimbangan.webp"
+                },
+                {
+                    "label": "Setelah Diolah",
+                    "url": "/dummy/hasil.webp"
+                }
+            ]
+        },
+        {
+            "id": "REQ-260427-L01-008",
+            "vendorName": "PT. Pituku",
+            "location": "Jl. Bekasi Raya Jatibening",
+            "sludgeType": "Sludge B3",
+            "volumeBefore": 1000,
+            "resultType": "Alternative Fuel",
+            "chartData": [
+                {
+                    "name": "Alternative Fuel",
+                    "value": 600,
+                    "color": "#0052FF"
+                },
+                {
+                    "name": "Insinerasi",
+                    "value": 400,
+                    "color": "#FF6B00"
+                }
+            ],
+            "photos": [
+                {
+                    "label": "Sebelum Diolah",
+                    "url": "/dummy/pengangkutan.webp"
+                },
+                {
+                    "label": "Penimbangan",
+                    "url": "/dummy/penimbangan.webp"
+                },
+                {
+                    "label": "Setelah Diolah",
+                    "url": "/dummy/hasil.webp"
+                }
+            ]
+        },
+        {
+            "id": "SB3-260420-P01-007",
+            "vendorName": "PT. Pituku",
+            "location": "Jl. Bekasi Raya Jatibening",
+            "sludgeType": "Sludge B3",
+            "volumeBefore": 1000,
+            "resultType": "Alternative Fuel",
+            "chartData": [
+                {
+                    "name": "Alternative Fuel",
+                    "value": 600,
+                    "color": "#0052FF"
+                },
+                {
+                    "name": "Insinerasi",
+                    "value": 400,
+                    "color": "#FF6B00"
+                }
+            ],
+            "photos": [
+                {
+                    "label": "Sebelum Diolah",
+                    "url": "/dummy/pengangkutan.webp"
+                },
+                {
+                    "label": "Penimbangan",
+                    "url": "/dummy/penimbangan.webp"
+                },
+                {
+                    "label": "Setelah Diolah",
+                    "url": "/dummy/hasil.webp"
+                }
+            ]
+        },
+        {
+            "id": "SB3-260427-P01-008",
+            "vendorName": "PT. Pituku",
+            "location": "Jl. Bekasi Raya Jatibening",
+            "sludgeType": "Sludge B3",
+            "volumeBefore": 1000,
+            "resultType": "Alternative Fuel",
+            "chartData": [
+                {
+                    "name": "Alternative Fuel",
+                    "value": 600,
+                    "color": "#0052FF"
+                },
+                {
+                    "name": "Insinerasi",
+                    "value": 400,
+                    "color": "#FF6B00"
+                }
+            ],
+            "photos": [
+                {
+                    "label": "Sebelum Diolah",
+                    "url": "/dummy/pengangkutan.webp"
+                },
+                {
+                    "label": "Penimbangan",
+                    "url": "/dummy/penimbangan.webp"
+                },
+                {
+                    "label": "Setelah Diolah",
+                    "url": "/dummy/hasil.webp"
+                }
+            ]
+        },
+        {
+            "id": "REQ-260401-L01-006",
+            "vendorName": "PT. Pituku",
+            "location": "Jl. Jakarta Pusat SCBD",
+            "sludgeType": "Domestik",
+            "volumeBefore": 500,
+            "resultType": "Beragam",
+            "chartData": [
+                {
+                    "name": "Compost",
+                    "value": 250,
+                    "color": "#78C485"
+                },
+                {
+                    "name": "Alternative Fuel",
+                    "value": 150,
+                    "color": "#88C9F9"
+                },
+                {
+                    "name": "biogas",
+                    "value": 50,
+                    "color": "#FCD876"
+                },
+                {
+                    "name": "Landfill",
+                    "value": 50,
+                    "color": "#F19A9B"
+                }
+            ],
+            "photos": [
+                {
+                    "label": "Sebelum Diolah",
+                    "url": "/dummy/pengangkutan.webp"
+                },
+                {
+                    "label": "Penimbangan",
+                    "url": "/dummy/penimbangan.webp"
+                },
+                {
+                    "label": "Setelah Diolah",
+                    "url": "/dummy/hasil.webp"
+                }
+            ]
+        },
+        {
+            "id": "SB3-260401-P01-006",
+            "vendorName": "PT. Pituku",
+            "location": "Jl. Bekasi Raya Jatibening",
+            "sludgeType": "Sludge B3",
+            "volumeBefore": 800,
+            "resultType": "Alternative Fuel",
+            "chartData": [
+                {
+                    "name": "Alternative Fuel",
+                    "value": 500,
+                    "color": "#0052FF"
+                },
+                {
+                    "name": "Insinerasi",
+                    "value": 300,
+                    "color": "#FF6B00"
+                }
+            ],
+            "photos": [
+                {
+                    "label": "Sebelum Diolah",
+                    "url": "/dummy/pengangkutan.webp"
+                },
+                {
+                    "label": "Penimbangan",
+                    "url": "/dummy/penimbangan.webp"
+                },
+                {
+                    "label": "Setelah Diolah",
+                    "url": "/dummy/hasil.webp"
+                }
+            ]
+        },
+        {
+            "id": "SB3-260428-P02-009",
+            "vendorName": "PT. Pituku",
+            "location": "Jl. Bekasi Raya Jatibening",
+            "sludgeType": "Sludge B3",
+            "volumeBefore": 550,
+            "resultType": "Alternative Fuel",
+            "chartData": [],
+            "photos": [
+                {
+                    "label": "Sebelum Diolah",
+                    "url": "/dummy/pengangkutan.webp"
+                }
+            ]
+        },
+        {
+            "id": "SB3-260429-P03-010",
+            "vendorName": "PT. Pituku",
+            "location": "Jl. Bekasi Raya Jatibening",
+            "sludgeType": "Sludge B3",
+            "volumeBefore": 1250,
+            "resultType": "Alternative Fuel",
+            "chartData": [],
+            "photos": [
+                {
+                    "label": "Sebelum Diolah",
+                    "url": "/dummy/pengangkutan.webp"
+                },
+                {
+                    "label": "Penimbangan",
+                    "url": "/dummy/penimbangan.webp"
+                }
+            ]
+        }
+    ],
+    "chatHistory": [
+        {
+            "id": "msg-1",
+            "role": "user",
+            "timestamp": "2026-07-04T10:00:00Z",
+            "blocks": [
+                {
+                    "type": "text",
+                    "content": "tolong cek data tren pengelolaan limbah perusahaan saya, kenapa penjualan minggu ini turun ya?"
+                }
+            ]
+        },
+        {
+            "id": "msg-2",
+            "role": "assistant",
+            "timestamp": "2026-07-04T10:00:15Z",
+            "blocks": [
+                {
+                    "type": "markdown",
+                    "content": "Halo, saya telah menganalisis data pengelolaan limbah Anda. Terdapat peningkatan volume limbah sebesar 15% dibandingkan periode sebelumnya. Faktor utama yang berkontribusi adalah meningkatnya aktivitas operasional serta penurunan tingkat daur ulang pada beberapa kategori limbah. Berikut rincian analisis dan rekomendasinya:\n\n### Tren Pengelolaan Limbah\n\nGrafik ini sudah merangkum seluruh data pengelolaan perusahaan Anda."
+                },
+                {
+                    "type": "chart",
+                    "chart_type": "bar",
+                    "title": "",
+                    "data": [
+                        {
+                            "label": "Mon",
+                            "value": 9000
+                        },
+                        {
+                            "label": "Tue",
+                            "value": 8300
+                        },
+                        {
+                            "label": "Wed",
+                            "value": 6000
+                        },
+                        {
+                            "label": "Thu",
+                            "value": 6300
+                        },
+                        {
+                            "label": "Fri",
+                            "value": 4100
+                        },
+                        {
+                            "label": "Sat",
+                            "value": 3400
+                        },
+                        {
+                            "label": "Sun",
+                            "value": 2900
+                        }
+                    ]
+                },
+                {
+                    "type": "markdown",
+                    "content": "**Volume Limbah Meningkat:** Total limbah yang dihasilkan meningkat 15% dibanding periode sebelumnya, dengan kontribusi terbesar berasal dari aktivitas produksi dan operasional harian."
+                }
+            ]
+        }
+    ]
+}

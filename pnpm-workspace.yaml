@@ -1,0 +1,19 @@
+packages:
+  - "."
+allowBuilds:
+  core-js: true
+  msw: true
+  sharp: true
+  unrs-resolver: true
+ignoredBuiltDependencies:
+  - msw
+  - sharp
+  - unrs-resolver
+minimumReleaseAge: 10080
+blockExoticSubdeps: true
+trustPolicy: no-downgrade
+trustPolicyExclude:
+  - eslint-import-resolver-typescript
+  - reselect
+  - semver
+  - undici-types

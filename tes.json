@@ -1,0 +1,65 @@
+{
+  "chatHistory": [
+    {
+      "id": "msg-1",
+      "role": "user",
+      "timestamp": "2026-07-04T10:00:00Z",
+      "blocks": [
+        {
+          "type": "text",
+          "content": "Tolong cek data tren pengelolaan limbah perusahaan saya, kenapa penjualan minggu ini turun ya?"
+        }
+      ]
+    },
+    {
+      "id": "msg-2",
+      "role": "assistant",
+      "timestamp": "2026-07-04T10:00:15Z",
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Halo, saya telah menganalisis data pengelolaan limbah Anda. Terdapat peningkatan volume limbah sebesar **15%** dibandingkan periode sebelumnya.\n\nFaktor utama yang berkontribusi adalah meningkatnya aktivitas operasional serta penurunan tingkat daur ulang pada beberapa kategori limbah.\n\n### Tren Pengelolaan Limbah\nGrafik ini sudah merangkum seluruh data pengelolaan perusahaan Anda:"
+        },
+        {
+          "type": "chart",
+          "chart_type": "bar",
+          "title": "Volume Limbah Harian (Kg)",
+          "data": [
+            {
+              "label": "Mon",
+              "value": 9000
+            },
+            {
+              "label": "Tue",
+              "value": 8300
+            },
+            {
+              "label": "Wed",
+              "value": 6000
+            },
+            {
+              "label": "Thu",
+              "value": 6300
+            },
+            {
+              "label": "Fri",
+              "value": 4100
+            },
+            {
+              "label": "Sat",
+              "value": 3400
+            },
+            {
+              "label": "Sun",
+              "value": 2900
+            }
+          ]
+        },
+        {
+          "type": "markdown",
+          "content": "**Kesimpulan Analisis:**\n* Total limbah yang dihasilkan meningkat secara signifikan di awal minggu (Senin-Selasa).\n* Kontribusi terbesar berasal dari aktivitas produksi dan operasional harian.\n\n**Rekomendasi:**\nSilakan periksa kembali efisiensi mesin di *Facility A* pada hari Senin, karena lonjakan limbah terjadi di sana."
+        }
+      ]
+    }
+  ]
+}
